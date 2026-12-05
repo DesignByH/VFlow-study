@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you reference this paper or its figures, please cite it as below."
+type: report
+title: "VFlow: Cooperative Multi-Layer VRAM Management for Unmodified DirectX 12 Games"
+abstract: >-
+  Pre-registered 144-run empirical study across REDengine 4 (Cyberpunk 2077, 2560x1440 Ray Tracing Ultra) and
+  Unreal Engine 5.1 (EzBench) evaluating VFlow, a cooperative user-space multi-layer DirectX 12 VRAM management
+  architecture operating above Windows WDDM without modifying game binaries, shaders, or OS kernel drivers.
+  Demonstrates up to +27.44% higher average FPS, +30.95% higher 1% low FPS, zero >50 ms severe stalls and up to
+  35.3x fewer hitches under 8 GB-class VRAM pressure, zero ray-tracing BVH collapses, 400% nearest-neighbor
+  visual integrity, and zero memory leaks, alongside exact characterization of the small-pool operating boundary.
+authors:
+  - given-names: "Chris"
+    family-names: "H."
+date-released: "2026-12-05"
+version: "1.0.0"
+url: "https://github.com/DesignByH/VFlow-study"
+repository-code: "https://github.com/DesignByH/VFlow-study"
+license: CC-BY-4.0
+keywords:
+  - VFlow
+  - DirectX 12
+  - VRAM
+  - video memory management
+  - WDDM
+  - ray tracing
+  - GPU performance
+  - pre-registration

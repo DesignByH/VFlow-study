@@ -1,0 +1,30 @@
+VFlow Public Study Release
+Copyright (c) 2026 Chris H.
+
+All reports, manuscript text, tables, and figures in this repository (README.md, CITATION.cff, and figures/)
+are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Important Exclusions & Patent Reservation:
+  1. Proprietary Runtime Excluded: The VFlow runtime software (its source code and compiled binaries) is
+     proprietary, is not part of this repository, and is not licensed under this repository.
+  2. No Patent or Trademark License (Patent Pending): Pursuant to Section 2(b)(2) of the CC BY 4.0 International
+     Public License, patent and trademark rights are explicitly NOT licensed under this release. All patent rights
+     covering the VFlow architecture and methods are expressly reserved (U.S. Provisional Patent Applications Pending).
+
+--------------------------------------------------------------------------------------------------------------------
+Creative Commons Attribution 4.0 International (CC BY 4.0) — Summary
+--------------------------------------------------------------------------------------------------------------------
+
+You are free to:
+  - Share: copy and redistribute the material in any medium or format
+  - Adapt: remix, transform, and build upon the material for any purpose, even commercially
+
+Under the following terms:
+  - Attribution: You must give appropriate credit, provide a link to the license, and indicate if changes were made.
+    Credit as: "Chris H., VFlow: Cooperative Multi-Layer VRAM Management for Unmodified DirectX 12 Games, 2026".
+  - No additional restrictions: You may not apply legal terms or technological measures that legally restrict others
+    from doing anything the license permits.
+  - No patent or trademark license: Patent and trademark rights are not licensed under CC BY 4.0 (Section 2(b)(2)).
+
+This is a human-readable summary of (and not a substitute for) the license. The full legal code is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode
