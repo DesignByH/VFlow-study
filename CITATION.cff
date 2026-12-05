@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you reference this paper or its figures, please cite it as below."
-type: report
+type: dataset
 title: "VFlow: Cooperative Multi-Layer VRAM Management for Unmodified DirectX 12 Games"
 abstract: >-
   Pre-registered 144-run empirical study across REDengine 4 (Cyberpunk 2077, 2560x1440 Ray Tracing Ultra) and
