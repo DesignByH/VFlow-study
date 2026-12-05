@@ -14,6 +14,7 @@ authors:
     family-names: "H."
 date-released: "2026-12-05"
 version: "1.0.0"
+doi: "10.5281/zenodo.24862060"
 url: "https://github.com/DesignByH/VFlow-study"
 repository-code: "https://github.com/DesignByH/VFlow-study"
 license: CC-BY-4.0

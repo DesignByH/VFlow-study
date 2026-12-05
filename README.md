@@ -2,7 +2,10 @@
 
 **Eliminating Reactive Kernel Eviction Cliffs Across REDengine 4 and Unreal Engine 5.1 with Lossless Visual Parity**
 
-*Engineered and validated with **AVC (Advanced Vision Coordinator) Factory** · Patent Pending*
+**Author:** Chris H. · **Released:** 5 December 2026 · *Engineered and validated with **AVC (Advanced Vision Coordinator) Factory** · Patent Pending*
+
+[![DOI: 10.5281/zenodo.24862060](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24862060-blue)](https://doi.org/10.5281/zenodo.24862060)
+![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)
 
 ---
 
