@@ -3,7 +3,7 @@ message: "If you reference this paper or its figures, please cite it as below."
 type: dataset
 title: "VFlow 3.0 (Transitioning to GFlow): Zero-Configuration Cooperative DirectX 12 VRAM Management (234-Run Study)"
 abstract: >-
-  234-run empirical study built with AVC (Advanced Vision Coordinator) across REDengine 4 (Cyberpunk 2077,
+  234-run empirical study engineered with AVC (Advanced Vision Coordinator) across REDengine 4 (Cyberpunk 2077,
   2560x1440 Ray Tracing Ultra) and Unreal Engine 5.1 (EzBench) combining the 144-run VFlow 2.1 baseline with 90
   new zero-configuration VFlow 3.0 (transitioning to GFlow) multi-cliff confirmatory and warm-seed runs plus a
   92-run CPU performance parity audit. Demonstrates +24.92% deep-cliff FPS (-22.34% frame time, Holm p=0.0234),
