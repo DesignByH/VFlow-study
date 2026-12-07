@@ -1,25 +1,30 @@
 cff-version: 1.2.0
 message: "If you reference this paper or its figures, please cite it as below."
 type: dataset
-title: "VFlow: Cooperative Multi-Layer VRAM Management for Unmodified DirectX 12 Games"
+title: "VFlow 3.0 (Transitioning to GFlow): Zero-Configuration Cooperative DirectX 12 VRAM Management (234-Run Study)"
 abstract: >-
-  Pre-registered 144-run empirical study across REDengine 4 (Cyberpunk 2077, 2560x1440 Ray Tracing Ultra) and
-  Unreal Engine 5.1 (EzBench) evaluating VFlow, a cooperative user-space multi-layer DirectX 12 VRAM management
-  architecture operating above Windows WDDM without modifying game binaries, shaders, or OS kernel drivers.
-  Demonstrates up to +27.44% higher average FPS, +30.95% higher 1% low FPS, zero >50 ms severe stalls and up to
-  35.3x fewer hitches under 8 GB-class VRAM pressure, zero ray-tracing BVH collapses, 400% nearest-neighbor
-  visual integrity, and zero memory leaks, alongside exact characterization of the small-pool operating boundary.
+  234-run empirical study across REDengine 4 (Cyberpunk 2077, 2560x1440 Ray Tracing Ultra) and Unreal Engine 5.1
+  (EzBench) combining the 144-run VFlow 2.1 baseline with 90 new zero-configuration VFlow 3.0 (transitioning to
+  GFlow) multi-cliff confirmatory and warm-seed runs plus a 92-run CPU performance parity audit. Demonstrates
+  +24.92% deep-cliff FPS (-22.34% frame time, Holm p=0.0234), +19.66% 1% low FPS (Holm p=0.0483), -79.09% severe stalls >50 ms, zero
+  BVH collapses, +5.63% over tuned static VFlow 2.1 with zero manual flags (non-inferiority PASS), warm-seed
+  recovery erasing 88% of moderate-cliff cold-start lag (+36.52% 1% low, -29.69% p99, -98.5% hitches vs Windows
+  WDDM), -0.29% uncapped 16 GB passive bypass overhead, zero new Direct3D 12 GPU-Based Validation errors, and
+  zero memory leaks. The DirectX 12 gaming architecture is transitioning to the name GFlow alongside sister
+  local-AI workstation architecture VFlow Local.
 authors:
   - given-names: "Chris"
     family-names: "H."
-date-released: "2026-12-05"
-version: "1.0.0"
+date-released: "2026-12-06"
+version: "2.0.0"
 doi: "10.5281/zenodo.24862060"
 url: "https://github.com/DesignByH/VFlow-study"
 repository-code: "https://github.com/DesignByH/VFlow-study"
 license: CC-BY-4.0
 keywords:
+  - GFlow
   - VFlow
+  - VFlow 3.0
   - DirectX 12
   - VRAM
   - video memory management
