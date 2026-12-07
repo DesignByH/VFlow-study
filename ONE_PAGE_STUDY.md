@@ -1,7 +1,7 @@
 # VFlow 3.0 *(Transitioning to `GFlow`)* — One-Page DirectX 12 Study (`234` Audited Runs)
 
 **Zero-Configuration Multi-Cliff VRAM Management for Unmodified DirectX 12 Games (`144` v2.1 Runs + `90` New v3.0 Runs)**  
-*Author: Chris H. · Updated: 6 December 2026 · Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending*
+*Author: Chris H. · Updated: 6 December 2026 · Patent Pending*
 
 [![DOI: 10.5281/zenodo.24862060](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24862060-blue)](https://doi.org/10.5281/zenodo.24862060)
 ![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)

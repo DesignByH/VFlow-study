@@ -2,7 +2,7 @@
 
 **Eliminating Reactive Kernel Eviction Cliffs Across REDengine 4 and Unreal Engine 5.1 — `234` Audited Runs (`144` v2.1 Baseline + `90` New Zero-Configuration v3.0 Runs)**
 
-**Author:** Chris H. · **Updated:** 6 December 2026 (`v2.0.0`; original `v1.0.0` released 5 December 2026) · *Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending*
+**Author:** Chris H. · **Updated:** 6 December 2026 (`v2.0.0`; original `v1.0.0` released 5 December 2026) · *Patent Pending*
 
 [![DOI: 10.5281/zenodo.24862060](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24862060-blue)](https://doi.org/10.5281/zenodo.24862060)
 ![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)
