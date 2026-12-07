@@ -2,7 +2,7 @@
 
 **Eliminating Reactive Kernel Eviction Cliffs Across REDengine 4 and Unreal Engine 5.1 — `234` Audited Runs (`144` v2.1 Baseline + `90` New Zero-Configuration v3.0 Runs)**
 
-**Author:** Chris H. · **Updated:** 6 December 2026 (`v2.0.0`; original `v1.0.0` released 5 December 2026) · *Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending*
+**Author:** Chris H. · **Updated:** 6 December 2026 (`v2.0.0`; original `v1.0.0` released 5 December 2026) · *Built and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending*
 
 [![DOI: 10.5281/zenodo.24862060](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24862060-blue)](https://doi.org/10.5281/zenodo.24862060)
 ![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)
@@ -358,7 +358,7 @@ Before running confirmatory multi-cliff blocks, the sealed `VFlow 3.0` binary cl
 
 ## 10. Conclusion
 
-Across **`234` audited DirectX 12 runs** (`144` `VFlow 2.1` + `90` `VFlow 3.0 / GFlow`), this study demonstrates that the 8 GB VRAM cliff in modern ray-traced games is largely an artifact of semantically blind, reactive OS-level eviction rather than an immutable GPU compute ceiling. By uniting lossless sub-resource mip tiering, read-only cross-launch asset seeding, and `VFlow 3.0`'s zero-configuration automatic pressure adaptation above WDDM, **`VFlow 3.0` *(transitioning to `GFlow`)*** delivers up to **`+27.44%` (`v2.1`) / `+24.92%` (`v3.0` zero-flag) higher deep-cliff FPS**, **`+36.52%` higher 1% lows**, **`-98.5%` fewer hitches**, **`0` ray-tracing BVH collapses**, **`-0.29%` uncapped `16 GB` passive overhead**, **`0` new Direct3D 12 GPU-Based Validation errors**, and verified **`92`-run CPU parity**—while transparently documenting both the UE 5.1 small-pool boundary and the cold-start-to-warm-seed transition.
+Across **`234` audited DirectX 12 runs** (`144` `VFlow 2.1` + `90` `VFlow 3.0 / GFlow`), this study—built with **AVC (Advanced Vision Coordinator)**—demonstrates that the 8 GB VRAM cliff in modern ray-traced games is largely an artifact of semantically blind, reactive OS-level eviction rather than an immutable GPU compute ceiling. By uniting lossless sub-resource mip tiering, read-only cross-launch asset seeding, and `VFlow 3.0`'s zero-configuration automatic pressure adaptation above WDDM, **`VFlow 3.0` *(transitioning to `GFlow`)*** delivers up to **`+27.44%` (`v2.1`) / `+24.92%` (`v3.0` zero-flag) higher deep-cliff FPS**, **`+36.52%` higher 1% lows**, **`-98.5%` fewer hitches**, **`0` ray-tracing BVH collapses**, **`-0.29%` uncapped `16 GB` passive overhead**, **`0` new Direct3D 12 GPU-Based Validation errors**, and verified **`92`-run CPU parity**—while transparently documenting both the UE 5.1 small-pool boundary and the cold-start-to-warm-seed transition.
 
 ---
 

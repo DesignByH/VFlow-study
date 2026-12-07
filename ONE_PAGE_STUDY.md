@@ -1,7 +1,7 @@
 # VFlow 3.0 *(Transitioning to `GFlow`)* — One-Page DirectX 12 Study (`234` Audited Runs)
 
 **Zero-Configuration Multi-Cliff VRAM Management for Unmodified DirectX 12 Games (`144` v2.1 Runs + `90` New v3.0 Runs)**  
-*Author: Chris H. · Updated: 6 December 2026 · Engineered and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending*
+*Author: Chris H. · Updated: 6 December 2026 · Built and validated with **AVC (Advanced Vision Coordinator)** · Patent Pending*
 
 [![DOI: 10.5281/zenodo.24862060](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24862060-blue)](https://doi.org/10.5281/zenodo.24862060)
 ![Paper & Figures: CC BY 4.0](https://img.shields.io/badge/paper%20%26%20figures-CC%20BY%204.0-blue)
@@ -47,4 +47,4 @@ When a modern ray-traced DirectX 12 game (*Cyberpunk 2077* `2560×1440` RT Ultra
 
 ---
 
-*Engineered and validated with **AVC (Advanced Vision Coordinator)** · Permanent Archive: [doi:10.5281/zenodo.24862060](https://doi.org/10.5281/zenodo.24862060) · Study & figures licensed `CC BY 4.0` (Patent Pending).*
+*Built and validated with **AVC (Advanced Vision Coordinator)** · Permanent Archive: [doi:10.5281/zenodo.24862060](https://doi.org/10.5281/zenodo.24862060) · Study & figures licensed `CC BY 4.0` (Patent Pending).*
